@@ -1,10 +1,8 @@
 # STAR-LabsOS
 
-**A bespoke Fedora-based desktop operating system for scientific computing, astronomy, mathematical research, security research and software development.**
+**A bespoke Fedora-based desktop operating system for scientific computing, astronomy, mathematical research, security research, software development, and gaming.**
 
-The canonical STAR-LabsOS terminal artwork is reproduced below from the project's supplied ASCII-art source.
-
-```text
+```
                                     .............:.::............................................................ 
 ----------------------------------------------------+-:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::.
 ---------------------------------------------------+=-.:-----::::::::::::::::::::::::::::::::::::::::::::::::::::.
@@ -60,7 +58,7 @@ The project targets Fedora 45 on x86_64 and aims to deliver a first-party Waylan
 
 ## Architecture
 
-STAR-LabsOS v0.1 adopts **Option B: a truly bespoke Wayland compositor**. The compositor and shell are STAR-LabsOS-owned components. Hyprland, Mutter/GNOME and KWin/Plasma are reference points for behavior and capabilities, not compositor backends.
+STAR-LabsOS v0.1 adopts **a truly bespoke Wayland compositor**. The compositor and shell are STAR-LabsOS-owned components. Hyprland, Mutter/GNOME and KWin/Plasma are reference points for behavior and capabilities, not compositor backends.
 
 Smithay is the leading infrastructure candidate, subject to the proof-of-concept gate in [ADR-001](docs/adr/ADR-001-compositor-foundation.md).
 
