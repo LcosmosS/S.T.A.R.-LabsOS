@@ -1,0 +1,17 @@
+[package]
+name = "star-labs-compositor-poc"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "Apache-2.0"
+publish = false
+description = "Nested Wayland compositor proof-of-concept workspace for STAR-LabsOS"
+
+[dependencies]
+smithay = { version = "=0.7.0", default-features = false, features = [
+    "backend_winit",
+    "renderer_gl",
+    "wayland_frontend",
+] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
